@@ -1,0 +1,2 @@
+Me llamo Juan Esteban Buitrago Mendivelso, tengo 19 años y soy estudiante de 6to semestre de ingeniería de sistemas. Soy una persona comprometida con las cosas que me propongo y mis responsabilidades (aunque soy muy malo organizando mi tiempo y tengo problemas de procastinación). Me apasiona la literatura (novelas y poesía principalmente) y me interesa la informática forense.
+![WhatsApp Image 2023-08-14 at 18 41 28](https://github.com/PUJ-ICM-6805/Dejate-Llevar/assets/112658763/02f3402d-3ff3-4155-8d5a-c4aad94a0eaa)
