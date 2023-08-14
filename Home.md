@@ -23,6 +23,12 @@ Me presento como Guti, con 19 años de edad, y me considero un adolescente sumam
 
  <img src="https://github.com/PUJ-ICM-6805/Dejate-Llevar/assets/63167278/abd7d818-aabe-4132-aa66-a32db9d2672b" width="500" height="600" alt="Daniel Esteban Gutierrez Rodriguez">
 
+### Juan Esteban Buitrago Mendivelso
+
+![WhatsApp Image 2023-08-14 at 18 41 28](https://github.com/PUJ-ICM-6805/Dejate-Llevar/assets/112658763/46e1e57f-8c13-4b1b-a1f2-78c8dbbd88f4)
+
+Me llamo Juan Esteban Buitrago Mendivelso, tengo 19 años y soy estudiante de 6to semestre de ingeniería de sistemas. Soy una persona comprometida con las cosas que me propongo y mis responsabilidades (aunque soy muy malo organizando mi tiempo y tengo problemas de procastinación). Me apasiona la literatura (novelas y poesía principalmente) y me interesa la informática forense.
+
 ## Sección de Diseño: 
 
 ### Presentación
