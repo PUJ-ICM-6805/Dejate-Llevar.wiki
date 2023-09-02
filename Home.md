@@ -62,3 +62,5 @@ Mi nombre es Daniel Orjuela, tengo 19 años y actualmente me encuentro cursando 
 ![image](https://github.com/PUJ-ICM-6805/Dejate-Llevar/assets/63167278/0ab07a69-0526-4783-9c9a-7bb1eb309074)
 
 
+### FIGMA
+https://www.figma.com/file/g8N9ZxOHtcRCSst6LHN3JK?node-id=0:1&locale=en&type=design
