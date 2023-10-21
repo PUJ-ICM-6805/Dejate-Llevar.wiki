@@ -42,6 +42,9 @@ Mi nombre es Daniel Orjuela, tengo 19 años y actualmente me encuentro cursando 
 ### Presentación
 [Presentation](https://www.canva.com/design/DAFqoeX5nIY/TKgrZqyiyBiE9J4hJz-uvg/edit?utm_content=DAFqoeX5nIY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+### Presentación 2
+https://www.canva.com/design/DAFx2BPwxUo/JuN5gooDexseCq4rvJbkNw/edit
+
 ### Diagrama Inicial de Casos de Uso del Proyecto
 
 #### EMPRESAS
